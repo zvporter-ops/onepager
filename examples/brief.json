@@ -1,0 +1,50 @@
+{
+  "title": "Field Notes — Q3 Delivery Review",
+  "subtitle": "Internal working record · not a signed deliverable · not legal advice",
+  "sections": [
+    {
+      "heading": "Where the work stands",
+      "lead": [
+        "Three workstreams are open. The newest ran for <b>six weeks</b> and produced a working prototype, a costed rollout plan, and one unresolved dependency on the vendor's API rate limits."
+      ],
+      "paragraphs": [
+        "<b>Scope is agreed.</b> The prototype covers the two flows that carry most of the volume; the third flow is explicitly deferred to the next quarter.",
+        "<b>Costs are estimates, not commitments.</b> Every figure below is a planning number derived from the pilot, not a quotation."
+      ],
+      "bullets": [
+        "Prototype: two flows, both passing the acceptance checks.",
+        "Rollout: staged over three releases, each reversible.",
+        "Open dependency: vendor rate limits, unresolved."
+      ]
+    },
+    {
+      "heading": "What is not established",
+      "paragraphs": [
+        "Which of the two candidate hosting arrangements is cheaper at scale; whether the vendor will raise the rate limit; and who owns the rollout after the pilot team disperses. These are held as questions, not findings."
+      ]
+    },
+    {
+      "heading": "Numbers",
+      "table": {
+        "header": ["Item", "Planning value"],
+        "rows": [
+          ["Pilot duration", "six weeks"],
+          ["Prototype flows delivered", "2 of 3"],
+          ["Releases planned", "3"]
+        ]
+      }
+    }
+  ],
+  "footer": "Prepared from the pilot records. Figures re-derived at build time; a figure that no longer re-finds stops the build.",
+  "banned": [
+    {
+      "pattern": "guaranteed\\s+delivery",
+      "reason": "nothing in the records supports a guarantee"
+    },
+    {
+      "pattern": "\\bapproved\\s+budget\\b",
+      "reason": "budget approval is not recorded anywhere"
+    }
+  ],
+  "required": ["six weeks", "rate limits", "reversible"]
+}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onepager"
+version = "0.1.0"
+description = "Build PDF documents that refuse to exist unless they fit one page and contain no banned claims."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["reportlab>=3.6"]
+
+[project.scripts]
+onepager = "onepager.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["onepager*"]
